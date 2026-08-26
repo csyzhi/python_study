@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "question": "用一句话解释什么是 Python 协程？"
+  },
+  {
+    "id": 2,
+    "question": "asyncio.gather() 和 asyncio.create_task() 有什么区别？"
+  },
+  {
+    "id": 3,
+    "question": "Python 中 async with 的作用是什么？"
+  },
+  {
+    "id": 4,
+    "question": "什么是事件循环（event loop）？用简单类比解释。"
+  },
+  {
+    "id": 5,
+    "question": "为什么 asyncio.Queue 设置 maxsize 后需要先启动消费者？"
+  }
+]
